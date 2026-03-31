@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Internet Explorer
+Comment=
+Exec=xfce4-terminal --minimize -x sh /home/florin/apps/launch_iexplorer.sh
+Icon=internet-web-browser
+Path=
+Terminal=true
+StartupNotify=false
